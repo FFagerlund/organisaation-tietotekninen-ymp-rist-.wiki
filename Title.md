@@ -215,6 +215,11 @@ Solut
 # subnet
 [Subnet](https://www.cloudflare.com/learning/network-layer/what-is-a-subnet/) kertoo mikä IP osoite kuuluu mihin toimipisteeseen 
 
+## Levyt
+- sata ssd / mekaaninen  5400 / 7200
+- m.2 sata / pcie
+- sas 10400 / 15200
+
 
         
 
