@@ -1,6 +1,6 @@
 # DHCP
 
-### Dynamic host configuration protocol 
+### [Dynamic host configuration protocol](https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol) 
 * Annetaan IP-osoitetietoja kysyville järjestelmille  
 * Asetukset automaattisesti 
 
@@ -35,12 +35,12 @@ Laitteisto
 
 # MAC-osoite, liikennöinti 
 
-Media access control  
+[Media access control](https://en.wikipedia.org/wiki/Medium_access_control#:~:text=more...%20more...%20In%20IEEE%20802%20LAN%2FMAN%20standards%2C%20the,with%20the%20wired%2C%20optical%20or%20wireless%20transmission%20medium.)  
 * a1 b2 c3 d4 e5 f6  
 * verkkolaitteen osoite 
 * Yksikäsitteinen 
 * reitittimen samalla puolella olevassa verkossa, eli samassa verkossa olevat koneet juttelevat keskenään MAC-osoitteilla  
-* arp 
+* [arp](https://en.wikipedia.org/wiki/Address_Resolution_Protocol) 
 * liikenne toiseen verkkoon tehdään ip-osoitteella 
 
 # Osoite
@@ -79,7 +79,7 @@ tärkeä tietää kenen palvelutarjoajan kautta data tulee
 # Verkot ja lähiverkot
 
 Protokollat 
-* Netbios          (harvoin) IBM
+* [Netbios](https://en.wikipedia.org/wiki/NetBIOS)          (harvoin) IBM
 * Netbeui
 * Ipxspx            (kadonnut)     Novell
 * TCP/IP v.4      Yleensä aina 
