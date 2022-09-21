@@ -233,6 +233,8 @@ MS IP-osoite automaattinen
 
 https://paaomablog.wordpress.com/
 dy.fi
+ripe.net
+
         
 
   
