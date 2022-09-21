@@ -164,8 +164,8 @@ Jos väärin, salasana tarkistetaan vielä AD:n (active directory) PDC-emulaatto
 **Suositellaan vähintään kahta domain controlleria **  
 
 # NIS 
-* Network information system 
-* Unix 
+* [Network information system](https://en.wikipedia.org/wiki/Network_information_system)
+* [Unix](https://en.wikipedia.org/wiki/Unix) 
 * Lanserver 
 * OS2/IBM + microsoft 
 * Novell directory service 
@@ -211,6 +211,10 @@ Solut
 |Myynti   |myynti RW, hallinto R|
 |Varasto  |myynti R, hallinto RW| 
 |Hallinto |hallinto RW          |
+
+# subnet
+[Subnet](https://www.cloudflare.com/learning/network-layer/what-is-a-subnet/) kertoo mikä IP osoite kuuluu mihin toimipisteeseen 
+
 
         
 
