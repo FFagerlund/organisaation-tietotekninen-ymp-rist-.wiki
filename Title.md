@@ -220,7 +220,19 @@ Solut
 - m.2 sata / pcie
 - sas 10400 / 15200
 
+# Sisäverkot 
 
+(ei toimi ilman NAT-palvelua)
+192.168.x.x  16 -> 255.255.x.x
+172.16-31.x.x 12-> 255.240.x.x
+10.x.x.x      8 -> 255.x.x.x
+(menee mustaan aukkoon ei käytettävissä)
+
+MS IP-osoite automaattinen
+169.254.x.x  16   255.255.0.0
+
+https://paaomablog.wordpress.com/
+dy.fi
         
 
   
