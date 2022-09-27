@@ -232,9 +232,9 @@ Solut
 MS IP-osoite automaattinen
 169.254.x.x  16   255.255.0.0
 
-https://paaomablog.wordpress.com/
-dy.fi
-ripe.net
+[blogi](https://paaomablog.wordpress.com/)
+[dy.fi](https://www.dy.fi/)
+[ripe.net](https://www.ripe.net/)
 
         
 
