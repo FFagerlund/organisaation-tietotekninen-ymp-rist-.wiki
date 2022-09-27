@@ -8,13 +8,9 @@
 * Palvelin-yhteiset-rw
 * Ulkoistettu ylläpitö ei havaitse mihin käyttäjä pitää lisätä
 
+# Käyttäjä
+* Käyttäjä    ---> jako   palvelin
+* Sharing Rajoittava"suppilo",
+* mitä oikeudet korkeintaan voivat olla
 
-# Tunnus
-* Tunnus -> Ryhmä -> oikeudet -> resurssi
-* Käyttäjälle ei määritellä yleensä oikeuksia poikkeuksena (kothakemisto sposti) ryhmät
-* Ryhmät Toimenkuvat/ Työtehtävät
-* Organisaatio rakenne Osastot/tiimit/toimipisteet
-* Kohde / oikeus perusteisetryhmät
-* Palvelin-yhteiset-r
-* Palvelin-yhteiset-rw
-* Ulkoistettu ylläpitö ei havaitse mihin käyttäjä pitää lisätä
+* tiedosto järjestelmä Security Oikeudet tarkemmin
