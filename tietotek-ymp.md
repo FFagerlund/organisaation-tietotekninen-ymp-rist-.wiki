@@ -48,18 +48,6 @@ Järjestelmässä määritelty max, hop count merkittäin  verkkoliikennepaket
 Trace pystyy katsomaan myls visuaalisella yleensä maksullisella reititn työkalulla. Visual route
 tärkeä tietää kenen palvelutarjoajan kautta data tulee  
 
-# Oikeudet
-
-* Tunnus -> kuuluu ryhmään -> ryhmä -> oikeudet -> resurssi -> -> 
-* Käyttäjälle ei määritellä yleensä oikeuksia poikkeuksena (kothakemisto sähköposti) ryhmät
-* Ryhmät  
-* Toimenkuvat / työtehtävät 
-* Organisaatio rakenne osastot/tiimit/toimipisteet 
-* Kohde/ oikeus perusteiset ryhmät 
-* Palvelin-yhteiset-r  
-* Palvelin-yhteiset-rw  
-* Ulkoistettu ylläpitö ei havaitse mihin käyttäjä pitää lisätä 
-
 # Verkot ja lähiverkot
 
 Protokollat 
@@ -68,17 +56,6 @@ Protokollat
 * Ipxspx            (kadonnut)     Novell
 * TCP/IP v.4      Yleensä aina 
 * TCP/IP v.6      "tulossa"  (operaattoriverkot)
-
-# Tunnus
-
-* Tunnus ->  Ryhmä -> oikeudet -> resurssi  
-* Käyttäjälle ei määritellä yleensä oikeuksia poikkeuksena (kothakemisto sposti) ryhmät
-* Ryhmät Toimenkuvat/ Työtehtävät 
-* Organisaatio rakenne Osastot/tiimit/toimipisteet 
-* Kohde / oikeus perusteisetryhmät
-* Palvelin-yhteiset-r
-* Palvelin-yhteiset-rw
-* Ulkoistettu ylläpitö ei havaitse mihin käyttäjä pitää lisätä
 
 # Laskenta, aliverkot/yliverkot 
 
@@ -110,44 +87,9 @@ Protokollat
 * Vmware tekee omat verkko-osoitteet 
 * Linuxiin jotta pystyy keskustelemaab virtuaalikoneiden kanssa 
 
-# Käyttäjä
-
-Käyttäjä    ---> jako   palvelin  
-               Sharing 
-               Rajoittava"suppilo",  
-mitä oikeudet korkeintaan voivat olla 
-
-tiedosto järjestelmä 
-Security 
-Oikeudet tarkemmin 
-
-# Kirjautumisalue 
- Palvelin, yhteiset palvelut ja tunnukset 
-          |
-       Työasema     
-
-WS01\matti    -> koneen ws01 tunnuksella matti 
-Firma\matti     -> AD firma tunnukella matti  
-[Matti@firma.intra](mailto:Matti@firma.intra) -> kirjautumisalue firma.intra tunnuksella matti 
-.\ matti   -> kirjaudutaan paikalliseen (konsoliin) tunnuksella matti (jos ei tiedä koneen nimeä)
-
-# Kirjautupispalvelin
-
-Domain controller     
-Vastaa käyttäjä kannasta 
-Koneelle annetan tunnus ja salasana 
-Kone salaa ja sekoittaa salasanan 27fjs8fgyfy656hg 
-Kone lähettää viestin verkkoon, "tarvitaan kirjautumispalvelua" tunnus ja salasana (sekoitettuna) BORADCAST ja dedikoitu viesti suoraan DC-koneelle (DNS), BROADCAST pysähtyy reitittemeen, ei liiku verkosta toiseen 
-Joku DC vastaa ja kertoo, onko tunnus ja salasanayhdistelmä oikein 
-Jos on, käyttäjä pääsee koneelle 
-Jos väärin, salasana tarkistetaan vielä AD:n (active directory) PDC-emulaattorilta     
- --------------- yksikään DC ei vastaa-------------------- 
- Kirjaudutaan Cached-tiedoilla, Windows työasema muistaa 10 viimeisintä kirjautujaa
-
-**Diaarinumero on kerrankäytettävissä**
-**Suositellaan vähintään kahta domain controlleria **  
 
 # NIS 
+
 * [Network information system](https://en.wikipedia.org/wiki/Network_information_system)
 * [Unix](https://en.wikipedia.org/wiki/Unix) 
 * Lanserver 
