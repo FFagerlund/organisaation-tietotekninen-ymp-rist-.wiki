@@ -12,7 +12,7 @@
 * Ei voi käyttää "oikeassa" internetissä, vaativat osoitteen väärenöspalvelun NAT 
 * Operaattoriosoite voi myös olla erikois-osoite 
 * Operaatorilaite 
-* Joko NAT tai bridge tilassa  
+* Joko [NAT](https://en.wikipedia.org/wiki/Network_address_translation) tai bridge tilassa  
 * Bridge tila on huono siksi, että kaikki jolla on sama osoite voi "kiusata" konetta, mutta NAT tilassa ei.
 * Bridge voi olla nopeampi, koska NAT verkko vaatii osoitteen "väärentämisen"
 
