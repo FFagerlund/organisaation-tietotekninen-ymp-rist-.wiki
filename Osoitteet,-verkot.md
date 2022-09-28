@@ -32,7 +32,7 @@
 * Tekstipohjaiset osoitteet 
 * Nimi -> numero 
 * Numerosta-> nimi 
-* DNS selvittää numeron ja numerosta nimen 
+* [DNS](https://fi.wikipedia.org/wiki/DNS) selvittää numeron ja numerosta nimen 
 * Osoite muoto 
 * Koneennimi.domani 
 * Domain muotoa nimi.nimialue (fi,se,com,net,org) 
