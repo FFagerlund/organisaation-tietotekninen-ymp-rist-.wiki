@@ -1,6 +1,6 @@
 # DHCP
 
-### [Dynamic host configuration protocol](https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol) 
+[Dynamic host configuration protocol](https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol) 
 * Annetaan IP-osoitetietoja kysyville järjestelmille  
 * Asetukset automaattisesti 
 
