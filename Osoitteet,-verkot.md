@@ -53,7 +53,7 @@ Protokollat
 * [Netbios](https://en.wikipedia.org/wiki/NetBIOS)          (harvoin) IBM
 * Netbeui
 * Ipxspx            (kadonnut)     Novell
-* TCP/IP v.4      Yleensä aina 
+* TCP/[IP v.4](https://en.wikipedia.org/wiki/IPv4)      Yleensä aina 
 * TCP/IP v.6      "tulossa"  (operaattoriverkot)
 
 # Laskenta, aliverkot/yliverkot 
