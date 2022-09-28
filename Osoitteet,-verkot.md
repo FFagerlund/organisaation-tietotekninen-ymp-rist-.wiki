@@ -100,7 +100,7 @@ Protokollat
 * Radius + kerberos 
 * Yleisesti käytetään NIS + radius + kerberos 
 
-# subnet
+# Subnet
 [Subnet](https://www.cloudflare.com/learning/network-layer/what-is-a-subnet/) kertoo mikä IP osoite kuuluu mihin toimipisteeseen 
 
 # Sisäverkot 
