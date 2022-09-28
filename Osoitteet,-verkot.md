@@ -63,7 +63,7 @@ Protokollat
 * 0 verkon numero ei saa käyttää osoitteena (verkon ensimmäinen osoite) 
 * 255 yleiskutsuosoite, ei saa käyttää (verkon viiminen osoite)
 * 192.168.196.10/24
-* Aliverkon peite 
+* [Aliverkon peite](https://fi.wikipedia.org/wiki/Aliverkko) 
 * 1111111.1111111.1111111.0000000 
 * Ensimmäisen 0 jälkeen tulee vain 0
 * IPv4 subnet calculator
