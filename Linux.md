@@ -4,8 +4,14 @@
 
 ```su -l```  
 
-|d rwx   | ***  | *** |     omistaja rhmä|
+|d rwx   | ***  | *** | omistaja rhmä|
 |----|----|------|---|
-|  omistaja | ryhmä |    muut |
+|  omistaja | ryhmä | muut |
 
 
+
+R=4   Luku 
+W=2   Kirjoitus
+X=1   Suoritus
+
+770
