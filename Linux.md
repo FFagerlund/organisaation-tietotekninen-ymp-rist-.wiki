@@ -1,1 +1,4 @@
 [linux rakenne](https://raseko-my.sharepoint.com/personal/47360_edu_raseko_fi/_layouts/15/onedrive.aspx?id=%2Fpersonal%2F47360%5Fedu%5Fraseko%5Ffi%2FDocuments%2Fict%2Dopinnot%2FLinux%20rakenne%2Epdf&parent=%2Fpersonal%2F47360%5Fedu%5Fraseko%5Ffi%2FDocuments%2Fict%2Dopinnot)
+
+
+```su -l```  
