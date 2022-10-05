@@ -3,3 +3,9 @@
 ```ctrl z``` lopettaa ohjelman
 
 ```su -l```  
+
+|d rwx   | ***  | *** |     omistaja rhmä|
+|----|----|------|---|
+|  omistaja | ryhmä |    muut |
+
+
