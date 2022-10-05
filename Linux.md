@@ -10,8 +10,9 @@
 
 
 
-R=4   Luku 
-W=2   Kirjoitus
-X=1   Suoritus
+|R=4|   Luku|
+|---|---| 
+|W=2|   Kirjoitus|
+|X=1|   Suoritus|
 
-770
+(0)770
