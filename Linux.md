@@ -21,3 +21,12 @@
 |X=1|   Suoritus|
 
 (0)770
+
+
+~kertoo että olllaan kotihakemistossa 
+```cd``` vie kotiin
+mkdir ~/harjoitus
+* cp _R/etc/. harjoitus/. 
+tai
+* [\]cp -a /etc/. harjoitus/. 
+kopioi etc kansion harjoitus kansioon
