@@ -26,7 +26,15 @@
 ~kertoo että olllaan kotihakemistossa 
 ```cd``` vie kotiin
 mkdir ~/harjoitus
-* cp _R/etc/. harjoitus/. 
-tai
-* [\]cp -a /etc/. harjoitus/. 
+* cp -R/etc/. harjoitus/. 
 kopioi etc kansion harjoitus kansioon
+* (\)cp -a /etc/. harjoitus/. kenon lisääminen cp eteen ajaa komennon ilman kysymättä joka tiedostosta varmiustusta
+cd komennolla hakemistoon
+ls listaa mitä kansiossa on 
+ls -l
+su -l _-> pä käyttäjä
+ln -s harjoitus/inittab (slinkki)
+softlink
+vi /harjoitus/testi
+i insert
+
