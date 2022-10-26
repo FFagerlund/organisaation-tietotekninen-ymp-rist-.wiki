@@ -8,8 +8,13 @@
 ## Määritellään oletus merkistö tietokannalle
 ```nano /etc/my.cnf.d/charset.cnf```
 
+```
+[mysqld]
+character-set-server = utf8mb4
 
-![Screenshot from 2022-10-26 10-04-18](https://user-images.githubusercontent.com/111054156/197957468-28711538-61ca-4479-b20b-3cdfea783c46.png)
+[client]
+default-character-set = utf8mb4
+```
 
 
 ## Määritetään MariaDB käynnistymään automaatisesti
@@ -26,9 +31,18 @@
 
 ## Muutetaan tiedostoa lisäämällä tiedoston loppuun
 ```nano /etc/php-fpm.d/www.conf```
+```
+; MH muutos 25.10.2022 10:15
+;
 
-
-![Screenshot from 2022-10-26 10-05-25](https://user-images.githubusercontent.com/111054156/197957694-b6203da0-0621-4fc0-8a15-f6b8a84229b4.png)
+php_value[max_execution_time] = 600
+php_value[memory_limit] = 2G
+php_value[post_max_size] = 2G
+php_value[upload_max_filesize] = 2G
+php_value[max_input_time] = 600
+php_value[max_input_vars] = 2000
+php_value[date.timezone] = Europe/Helsinki
+```
 
 
 
@@ -44,9 +58,18 @@
 ### Määritellään Wordpress palvelun asetukset apacheen
 ```nano /etc/httpd/conf.d/wordpress.conf```
 
+```
+Timeout 600
+ProxyTimeout 600
 
-![Screenshot from 2022-10-26 10-07-29](https://user-images.githubusercontent.com/111054156/197958025-157c90ba-0f7e-4d5b-9558-a50c612cdf87.png)
+Alias /wordpress "/var/www/wordpress/"
+<Directory "/var/www/wordpress">
+    Options FollowSymLinks
+    AllowOverride All
+    Require all granted
+</Directory>
 
+```
 
 ### käynnistetään Apache uudelleen
 ```systemctl restart httpd```
