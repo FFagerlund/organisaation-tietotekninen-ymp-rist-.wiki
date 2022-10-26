@@ -31,18 +31,12 @@ firewall-cmd --runtime-to-permanent
 
 # Muutetaan tiedostoa lisäämällä tiedoston loppuun
 ```nano /etc/php-fpm.d/www.conf```
-```
-; MH muutos 25.10.2022 10:15
-;
 
-php_value[max_execution_time] = 600
-php_value[memory_limit] = 2G
-php_value[post_max_size] = 2G
-php_value[upload_max_filesize] = 2G
-php_value[max_input_time] = 600
-php_value[max_input_vars] = 2000
-php_value[date.timezone] = Europe/Helsinki
-```
+
+![Screenshot from 2022-10-26 10-05-25](https://user-images.githubusercontent.com/111054156/197957694-b6203da0-0621-4fc0-8a15-f6b8a84229b4.png)
+
+
+
 ## Käynnistetään palvelu uudelleen
 systemctl restart php-fpm
 mysql
@@ -53,17 +47,10 @@ tar zxvf latest.tar.gz -C /var/www/
 chown -R apache. /var/www/wordpress 
 ### Määritellään Wordpress palvelun asetukset apacheen
 nano /etc/httpd/conf.d/wordpress.conf
-```
-Timeout 600
-ProxyTimeout 600
 
-Alias /wordpress "/var/www/wordpress/"
-<Directory "/var/www/wordpress">
-    Options FollowSymLinks
-    AllowOverride All
-    Require all granted
-</Directory>
-```
+
+![Screenshot from 2022-10-26 10-07-29](https://user-images.githubusercontent.com/111054156/197958025-157c90ba-0f7e-4d5b-9558-a50c612cdf87.png)
+
 
 # käynnistetään Apache uudelleen
 systemctl restart httpd
