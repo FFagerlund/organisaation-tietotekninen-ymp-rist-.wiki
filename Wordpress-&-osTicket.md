@@ -1,11 +1,7 @@
 # PHP asennus
-``` 
-dnf -y install php
-php -v
-```
-## Käynnistetään apache uudelleen ja tarkistetaan php-fpm toimivuus
+``` dnf -y install php```
+### Käynnistetään apache uudelleen ja tarkistetaan php-fpm toimivuus
 ```systemctl restart httpd```
-
 # Asennetaan MariaDB palvelin
 ```dnf -y install mariadb-server```
 
@@ -16,20 +12,19 @@ php -v
 ![Screenshot from 2022-10-26 10-04-18](https://user-images.githubusercontent.com/111054156/197957468-28711538-61ca-4479-b20b-3cdfea783c46.png)
 
 
-### Määritetään MariaDB käynnistymään automaatisesti
-systemctl enable --now mariadb 
-
+## Määritetään MariaDB käynnistymään automaatisesti
+```systemctl enable --now mariadb``` 
 ### Suoritetaan oletusasetusten scripti
-mysql_secure_installation 
+```mysql_secure_installation``` 
 
-### Määritellään MariaDB palomuuriasetukset
-firewall-cmd --add-service=mysql
-firewall-cmd --runtime-to-permanent
+## Määritellään MariaDB palomuuriasetukset
+```firewall-cmd --add-service=mysql```
+```firewall-cmd --runtime-to-permanent```
 
 ### Asennetaan lopun Wordpress alustan tarvitsemat php-moduulit
- dnf -y install php-pear php-mbstring php-pdo php-gd php-mysqlnd php-enchant enchant hunspell
+```dnf -y install php-pear php-mbstring php-pdo php-gd php-mysqlnd php-enchant enchant hunspell```
 
-# Muutetaan tiedostoa lisäämällä tiedoston loppuun
+## Muutetaan tiedostoa lisäämällä tiedoston loppuun
 ```nano /etc/php-fpm.d/www.conf```
 
 
@@ -37,79 +32,77 @@ firewall-cmd --runtime-to-permanent
 
 
 
-## Käynnistetään palvelu uudelleen
-systemctl restart php-fpm
-mysql
+### Käynnistetään palvelu uudelleen
+```systemctl restart php-fpm```
+
 # ladataan wordpress ja puretaan ladattu paketti /var/www hakemiston alle
-wget https://wordpress.org/latest.tar.gz 
-tar zxvf latest.tar.gz -C /var/www/ 
-# Korjataan wordpress hakemiston oikeudet alihakemistoineen
-chown -R apache. /var/www/wordpress 
+```wget https://wordpress.org/latest.tar.gz```
+```tar zxvf latest.tar.gz -C /var/www/```
+
+### Korjataan wordpress hakemiston oikeudet alihakemistoineen
+```chown -R apache. /var/www/wordpress```
 ### Määritellään Wordpress palvelun asetukset apacheen
-nano /etc/httpd/conf.d/wordpress.conf
+```nano /etc/httpd/conf.d/wordpress.conf```
 
 
 ![Screenshot from 2022-10-26 10-07-29](https://user-images.githubusercontent.com/111054156/197958025-157c90ba-0f7e-4d5b-9558-a50c612cdf87.png)
 
 
-# käynnistetään Apache uudelleen
-systemctl restart httpd
+### käynnistetään Apache uudelleen
+```systemctl restart httpd```
 
-# määritellään seLinux poikkeukset
-setsebool -P httpd_can_network_connect on
-setsebool -P domain_can_mmap_files on 
-setsebool -P httpd_unified on 
+### määritellään seLinux poikkeukset
+```setsebool -P httpd_can_network_connect on```
+```setsebool -P domain_can_mmap_files on```
+```setsebool -P httpd_unified on``` 
+### määritellään osTIcket tietokanta ja tunnus-asetukset 
 mysql
 
-## määritellään osTIcket tietokanta ja tunnus-asetukset 
-mysql
+## asennetaan kaksi lisärepositoryä (remi ja epel)
+```dnf -y install epel-release```
+```sudo dnf module install php:remi-8.0 -y```
+```dnf -y install hhtps://rpms.remirepo.net/enterprise/remi-release-9.rpm```
+```dnf -y install yum-utils```
 
-# asennetaan kaksi lisärepositoryä (remi ja epel)
-dnf -y install epel-release
-sudo dnf module install php:remi-8.0 -y
-dnf -y install hhtps://rpms.remirepo.net/enterprise/remi-release-9.rpm
-dnf -y install yum-utils
-
-# Resetoidaan PHP moduli-asetukset ja asennetaan PHP 8.0 Remi-reposta 
-dnf module reset php -y
-dnf module reset php -y
-dnf -y install hhtps://rpms.remirepo.net/enterprise/remi-release-9.rpm
-dnf -y install https://rpms.remirepo.net/enterprise/remi-release-9.rpm
-dnf module reset php -y
-dnf module install php:remi-8.0 -y
+### Resetoidaan PHP moduli-asetukset ja asennetaan PHP 8.0 Remi-reposta 
+```dnf module reset php -y```
+```dnf module reset php -y```
+```dnf -y install hhtps://rpms.remirepo.net/enterprise/remi-release-9.rpm```
+```dnf -y install https://rpms.remirepo.net/enterprise/remi-release-9.rpm```
+```dnf module reset php -y```
+```dnf module install php:remi-8.0 -y```
 
 # asennetaan muut tarvittavat moduulit
-dnf -y install php php-{fpm,mysqlnd,pear,cgi,common,curl,gettext,zip,opcache,apcu,imap,intl,gd,bcmath} -y
+```dnf -y install php php-{fpm,mysqlnd,pear,cgi,common,curl,gettext,zip,opcache,apcu,imap,intl,gd,bcmath} -y```
 
 # asennetaan apusovellukset
-yum -y install curl wget unzip vim
-luodaan osTciket kansio ja puretaan ladattu sovellus sinne
-cd /var/www
-mkdir osTicket
-cd osTicket/
-unzip /home/user/Downloads/osTicket-v1.17.zip
+```yum -y install curl wget unzip vim```
+###luodaan osTciket kansio ja puretaan ladattu sovellus sinne
+```cd /var/www```
+```mkdir osTicket```
+```cd osTicket/```
+```unzip /home/user/Downloads/osTicket-v1.17.zip```
 
-# luodaan asetus-tiedosto
-cd upload/include/
-cp ost-sampleconfig.php ost-config.php
+### luodaan asetus-tiedosto
+```cd upload/include/```
+```cp ost-sampleconfig.php ost-config.php```
 
 ## määritellään osticket hakemiston oletus-oikeudet apachelle
-chown -R apache:apache /var/www/osTicket
-ls
+```chown -R apache:apache /var/www/osTicket```
 cd
-# määritellään osTicket sivuston apache-asetukset
-nano /etc/httpd/conf.d/osT.conf
+## määritellään osTicket sivuston apache-asetukset
+```nano /etc/httpd/conf.d/osT.conf```
 
-# käynnistetään apache uudelleen
-systemctl restart httpd
+### käynnistetään apache uudelleen
+```systemctl restart httpd```
 
-mysql
+***
+
 cd /var/www/osticket/upload/
 cd /var/www/osTicket/upload/
 chmod 0644 include/ost-config.php
 rm -Rf setup
-
-
+***
 mariaDB
 ```
 create\040database\040testi;
