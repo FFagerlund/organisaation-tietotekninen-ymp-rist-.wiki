@@ -80,6 +80,16 @@ Alias /wordpress "/var/www/wordpress/"
 ```setsebool -P httpd_unified on``` 
 ### määritellään osTIcket tietokanta ja tunnus-asetukset 
 mysql
+```
+MariaDB [(none)]> create database wordpress; 
+Query OK, 1 row affected (0.00 sec)
+
+MariaDB [(none)]> grant all privileges on wordpress.* to wordpress@'localhost' identified by 'password'; 
+Query OK, 0 rows affected (0.00 sec)
+
+MariaDB [(none)]> flush privileges; 
+Query OK, 0 rows affected (0.00 sec)
+```
 
 ## asennetaan kaksi lisärepositoryä (remi ja epel)
 ```dnf -y install epel-release```
