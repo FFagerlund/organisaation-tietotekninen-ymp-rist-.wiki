@@ -4,6 +4,7 @@
 ``` dnf -y install php```
 ### Käynnistetään apache uudelleen ja tarkistetaan php-fpm toimivuus
 ```systemctl restart httpd```
+```systemctl status php-fpm```
 # Asennetaan MariaDB palvelin
 ```dnf -y install mariadb-server```
 
