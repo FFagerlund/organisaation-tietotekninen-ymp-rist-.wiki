@@ -77,7 +77,8 @@ mysql
 
 # asennetaan apusovellukset
 ```yum -y install curl wget unzip vim```
-###luodaan osTciket kansio ja puretaan ladattu sovellus sinne
+
+### Luodaan osTciket kansio ja puretaan ladattu sovellus sinne
 ```cd /var/www```
 ```mkdir osTicket```
 ```cd osTicket/```
