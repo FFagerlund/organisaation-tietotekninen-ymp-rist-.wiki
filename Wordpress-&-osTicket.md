@@ -1,3 +1,5 @@
+```su -l ```
+
 # PHP asennus
 ``` dnf -y install php```
 ### Käynnistetään apache uudelleen ja tarkistetaan php-fpm toimivuus
