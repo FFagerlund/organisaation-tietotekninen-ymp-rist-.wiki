@@ -58,3 +58,13 @@ cd /var/www/osTicket/upload/
 chmod 0644 include/ost-config.php
 rm -Rf setup
 ```
+
+mariaDB
+```
+create\040database\040testi;
+grant\040all\040privileges\040on\040testi.*\040to\040wpuser@'localhost'\040identified\040by\040'Q2werty';\040
+flush\040privileges;\040
+CREATE\040DATABASE\040osticket_db;
+GRANT\040ALL\040PRIVILEGES\040ON\040osticket_db.*\040TO\040osticket_user@localhost\040IDENTIFIED\040BY\040"Q2werty";
+FLUSH\040PRIVILEGES;
+```
