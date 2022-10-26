@@ -11,6 +11,11 @@ dnf -y install mariadb-server
 
 ## Määritellään oletus merkistö tietokannalle
 nano /etc/my.cnf.d/charset.cnf
+[mysqld]
+character-set-server = utf8mb4
+
+[client]
+default-character-set = utf8mb4
 
 ### Määritetään MariaDB käynnistymään automaatisesti
 systemctl enable --now mariadb 
@@ -60,44 +65,58 @@ Alias /wordpress "/var/www/wordpress/"
     Require all granted
 </Directory>
 ```
+
 # käynnistetään Apache uudelleen
 systemctl restart httpd
+
 # määritellään seLinux poikkeukset
 setsebool -P httpd_can_network_connect on
 setsebool -P domain_can_mmap_files on 
 setsebool -P httpd_unified on 
 mysql
+
+## määritellään osTIcket tietokanta ja tunnus-asetukset 
 mysql
+
+# asennetaan kaksi lisärepositoryä (remi ja epel)
 dnf -y install epel-release
 sudo dnf module install php:remi-8.0 -y
 dnf -y install hhtps://rpms.remirepo.net/enterprise/remi-release-9.rpm
 dnf -y install yum-utils
+
+# Resetoidaan PHP moduli-asetukset ja asennetaan PHP 8.0 Remi-reposta 
 dnf module reset php -y
 dnf module reset php -y
 dnf -y install hhtps://rpms.remirepo.net/enterprise/remi-release-9.rpm
 dnf -y install https://rpms.remirepo.net/enterprise/remi-release-9.rpm
 dnf module reset php -y
 dnf module install php:remi-8.0 -y
+
+# asennetaan muut tarvittavat moduulit
 dnf -y install php php-{fpm,mysqlnd,pear,cgi,common,curl,gettext,zip,opcache,apcu,imap,intl,gd,bcmath} -y
+
+# asennetaan apusovellukset
 yum -y install curl wget unzip vim
-ls
-ls /home/user/downloads/
-ls /home/user/Downloads/
+luodaan osTciket kansio ja puretaan ladattu sovellus sinne
 cd /var/www
 mkdir osTicket
-ls
 cd osTicket/
-unzip /home/user/Downloads/osTicket
 unzip /home/user/Downloads/osTicket-v1.17.zip
-ls -l
+
+# luodaan asetus-tiedosto
 cd upload/include/
 cp ost-sampleconfig.php ost-config.php
+
+## määritellään osticket hakemiston oletus-oikeudet apachelle
 chown -R apache:apache /var/www/osTicket
 ls
 cd
-nano /etc/httpd/conf.
+# määritellään osTicket sivuston apache-asetukset
 nano /etc/httpd/conf.d/osT.conf
+
+# käynnistetään apache uudelleen
 systemctl restart httpd
+
 mysql
 cd /var/www/osticket/upload/
 cd /var/www/osTicket/upload/
