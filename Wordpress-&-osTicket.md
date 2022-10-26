@@ -99,10 +99,10 @@ cd
 
 ***
 
-cd /var/www/osticket/upload/
-cd /var/www/osTicket/upload/
-chmod 0644 include/ost-config.php
-rm -Rf setup
+```cd /var/www/osticket/upload/```
+```cd /var/www/osTicket/upload/```
+```chmod 0644 include/ost-config.php```
+```rm -Rf setup```
 ***
 mariaDB
 ```
