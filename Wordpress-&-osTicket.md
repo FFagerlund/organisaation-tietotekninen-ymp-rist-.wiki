@@ -52,6 +52,20 @@ php_value[date.timezone] = Europe/Helsinki
 ### Käynnistetään palvelu uudelleen
 ```systemctl restart php-fpm```
 
+### mysql
+
+ 
+```
+MariaDB [(none)]> create database wordpress; 
+Query OK, 1 row affected (0.00 sec)
+
+MariaDB [(none)]> grant all privileges on wordpress.* to wordpress@'localhost' identified by 'password'; 
+Query OK, 0 rows affected (0.00 sec)
+
+MariaDB [(none)]> flush privileges; 
+Query OK, 0 rows affected (0.00 sec)
+```
+
 # ladataan wordpress ja puretaan ladattu paketti /var/www hakemiston alle
 ```wget https://wordpress.org/latest.tar.gz```
 ```tar zxvf latest.tar.gz -C /var/www/```
