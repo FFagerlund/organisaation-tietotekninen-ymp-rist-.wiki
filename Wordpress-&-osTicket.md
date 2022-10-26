@@ -11,11 +11,10 @@ php -v
 
 ## Määritellään oletus merkistö tietokannalle
 ```nano /etc/my.cnf.d/charset.cnf```
-[mysqld]
-character-set-server = utf8mb4
 
-[client]
-default-character-set = utf8mb4
+
+![Screenshot from 2022-10-26 10-04-18](https://user-images.githubusercontent.com/111054156/197957468-28711538-61ca-4479-b20b-3cdfea783c46.png)
+
 
 ### Määritetään MariaDB käynnistymään automaatisesti
 systemctl enable --now mariadb 
