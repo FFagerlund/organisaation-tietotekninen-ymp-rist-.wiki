@@ -4,13 +4,13 @@ dnf -y install php
 php -v
 ```
 ## Käynnistetään apache uudelleen ja tarkistetaan php-fpm toimivuus
-systemctl restart httpd
+```systemctl restart httpd```
 
 # Asennetaan MariaDB palvelin
-dnf -y install mariadb-server
+```dnf -y install mariadb-server```
 
 ## Määritellään oletus merkistö tietokannalle
-nano /etc/my.cnf.d/charset.cnf
+```nano /etc/my.cnf.d/charset.cnf```
 [mysqld]
 character-set-server = utf8mb4
 
