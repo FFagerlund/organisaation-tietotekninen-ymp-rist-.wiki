@@ -1,22 +1,68 @@
-```
+# PHP asennus
+``` 
 dnf -y install php
 php -v
+```
+## Käynnistetään apache uudelleen ja tarkistetaan php-fpm toimivuus
 systemctl restart httpd
+
+# Asennetaan MariaDB palvelin
 dnf -y install mariadb-server
+
+## Määritellään oletus merkistö tietokannalle
 nano /etc/my.cnf.d/charset.cnf
+
+### Määritetään MariaDB käynnistymään automaatisesti
 systemctl enable --now mariadb 
+
+### Suoritetaan oletusasetusten scripti
 mysql_secure_installation 
+
+### Määritellään MariaDB palomuuriasetukset
 firewall-cmd --add-service=mysql
 firewall-cmd --runtime-to-permanent
+
+### Asennetaan lopun Wordpress alustan tarvitsemat php-moduulit
  dnf -y install php-pear php-mbstring php-pdo php-gd php-mysqlnd php-enchant enchant hunspell
-nano /etc/php-fpm.d/www.conf
+
+# Muutetaan tiedostoa lisäämällä tiedoston loppuun
+```nano /etc/php-fpm.d/www.conf```
+```
+; MH muutos 25.10.2022 10:15
+;
+
+php_value[max_execution_time] = 600
+php_value[memory_limit] = 2G
+php_value[post_max_size] = 2G
+php_value[upload_max_filesize] = 2G
+php_value[max_input_time] = 600
+php_value[max_input_vars] = 2000
+php_value[date.timezone] = Europe/Helsinki
+```
+## Käynnistetään palvelu uudelleen
 systemctl restart php-fpm
 mysql
+# ladataan wordpress ja puretaan ladattu paketti /var/www hakemiston alle
 wget https://wordpress.org/latest.tar.gz 
 tar zxvf latest.tar.gz -C /var/www/ 
+# Korjataan wordpress hakemiston oikeudet alihakemistoineen
 chown -R apache. /var/www/wordpress 
+### Määritellään Wordpress palvelun asetukset apacheen
 nano /etc/httpd/conf.d/wordpress.conf
+```
+Timeout 600
+ProxyTimeout 600
+
+Alias /wordpress "/var/www/wordpress/"
+<Directory "/var/www/wordpress">
+    Options FollowSymLinks
+    AllowOverride All
+    Require all granted
+</Directory>
+```
+# käynnistetään Apache uudelleen
 systemctl restart httpd
+# määritellään seLinux poikkeukset
 setsebool -P httpd_can_network_connect on
 setsebool -P domain_can_mmap_files on 
 setsebool -P httpd_unified on 
@@ -57,7 +103,7 @@ cd /var/www/osticket/upload/
 cd /var/www/osTicket/upload/
 chmod 0644 include/ost-config.php
 rm -Rf setup
-```
+
 
 mariaDB
 ```
