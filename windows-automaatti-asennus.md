@@ -111,4 +111,5 @@ ladataan DHCP server ja Win Deployment services
 Win Deployment services =
  configure server
 
-
+***
+DHCP lisätään scope
