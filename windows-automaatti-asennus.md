@@ -55,3 +55,19 @@ kopioidaan DVD levyltä kaikki /E: levyn setup kansioon
 
 ![image](https://user-images.githubusercontent.com/111054156/201878167-431adb30-d3db-4516-854b-f9e7f6d7ac47.png)
 
+
+Windows image
+
+Valittiin sieltä setup kansio jonka alta valittiin sources ja sieltä install
+
+Anwser file siitä uusi anwser file
+
+
+![image](https://user-images.githubusercontent.com/111054156/201880825-e1367a48-d780-4804-a174-31999eadc882.png)
+
+
+disk hiiren 2 add setting to
+
+sen jälkeen sen pitäisi näkyä anwser file kohdassa
+
+
