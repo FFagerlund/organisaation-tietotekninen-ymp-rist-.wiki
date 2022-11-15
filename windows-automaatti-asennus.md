@@ -104,7 +104,11 @@ Näissä pitää tietää mitä laittaa lohkoihin tietoja ei kerrota missään
 [windows 10 unattended generator](https://schneegans.de/windows/unattend-generator/)
 helpoin tapa saada suurin piirtein toimiva automaatti asennus
 
+***
 
+ladataan DHCP server ja Win Deployment services
 
+Win Deployment services =
+ configure server
 
 
