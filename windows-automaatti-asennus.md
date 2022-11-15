@@ -1,3 +1,3 @@
-tehdään setup serveriin muutoksia =
-remove roles and features poistettiin sieltä windows defender antivirus
-tehtiin koneesta ad eli lisättiin active directory domain services
+~ Tehdään setup serveriin muutoksia =
+~ Remove roles and features poistettiin sieltä windows defender antivirus
+~ Tehtiin koneesta ad eli lisättiin active directory domain services
