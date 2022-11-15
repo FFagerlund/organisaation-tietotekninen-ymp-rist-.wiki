@@ -70,4 +70,27 @@ disk hiiren 2 add setting to
 
 sen jälkeen sen pitäisi näkyä anwser file kohdassa
 
+![image](https://user-images.githubusercontent.com/111054156/201881196-fd0c1085-d4bf-4578-977c-b194372ee49c.png)
+
+
+create partition
+
+new
+
+![image](https://user-images.githubusercontent.com/111054156/201881474-faa6e3ec-8866-4e69-97b5-db84d504075f.png)
+
+
+![image](https://user-images.githubusercontent.com/111054156/201881658-bbd3c5ba-d248-4a9b-a3f2-7e288e5bc251.png)
+
+
+toinen 
+
+modify partition
+
+![image](https://user-images.githubusercontent.com/111054156/201882086-4efb67ae-d8c4-42f1-90a7-0eced67e39c2.png)
+
+![image](https://user-images.githubusercontent.com/111054156/201882144-e22eb6f7-152f-4da3-9d80-5a7f1d01df21.png)
+
+
+
 
