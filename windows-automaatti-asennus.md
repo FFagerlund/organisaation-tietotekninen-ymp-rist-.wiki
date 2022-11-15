@@ -29,9 +29,10 @@ Valittiin ylempi 2004 versio
 1. Voi käynnistää sovellukset niinkuin haluaa
 2. Työkalut joilla tehdään automaatti asennus
 3. Pystyy configuroimaan / tekee valmiita paketteja jotka käynnistyy kun kone aukeaa
-4. Tarkotettu käyttäjä asetuksen muuttamiseen kesken asennuksen
-5. voidaan etäältä vaihtaa aktivointi avain
-6. voidaan testata kuinka nopea järjestelmä on / erilaisia mittareita
-7. App-v voi tehdä template pohjia (harvinainen)
-8. App-v jos tehdään virtuaali sovelluksia esim win xp jolla käytetään officea
+
+5. Tarkotettu käyttäjä asetuksen muuttamiseen kesken asennuksen
+6. voidaan etäältä vaihtaa aktivointi avain
+7. voidaan testata kuinka nopea järjestelmä on / erilaisia mittareita
+8. App-v voi tehdä template pohjia (harvinainen)
+9. App-v jos tehdään virtuaali sovelluksia esim win xp jolla käytetään officea
 10. voi yhdistää koneet usb:n kautta (älä laita perus usb johtoa) (mut ketää ei käytä tätä anyway)
