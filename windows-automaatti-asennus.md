@@ -40,6 +40,9 @@ Valittiin ylempi 2004 versio
 * Vaihdetaan serverin asennusmedia 
 
 Windows system image manager = 
-työkalu jolla rakennetaan automaatti asennus tedosto
+Työkalu jolla rakennetaan automaatti asennus tedosto
+Distribution share luodaan virtuaali kovalevyyn tiedosto 
+kopioidaan DVD levyltä kaikki /E: levyn setup kansioon
 
+![image](https://user-images.githubusercontent.com/111054156/201877361-7a3fbd02-1310-4340-b38a-889f3e55334a.png)
 
