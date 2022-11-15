@@ -82,14 +82,27 @@ new
 
 ![image](https://user-images.githubusercontent.com/111054156/201881658-bbd3c5ba-d248-4a9b-a3f2-7e288e5bc251.png)
 
-
 toinen 
+
 
 modify partition
 
+new
+
 ![image](https://user-images.githubusercontent.com/111054156/201882086-4efb67ae-d8c4-42f1-90a7-0eced67e39c2.png)
 
+
 ![image](https://user-images.githubusercontent.com/111054156/201882144-e22eb6f7-152f-4da3-9d80-5a7f1d01df21.png)
+
+toinen
+
+
+Tässä oli vasta noin 10 % koko asennuksesta
+Näissä pitää tietää mitä laittaa lohkoihin tietoja ei kerrota missään
+
+
+[windows 10 unattended generator](https://schneegans.de/windows/unattend-generator/)
+helpoin tapa saada suurin piirtein toimiva automaatti asennus
 
 
 
