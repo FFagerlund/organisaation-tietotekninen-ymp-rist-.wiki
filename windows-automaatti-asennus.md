@@ -3,4 +3,8 @@
 * Tehtiin koneesta ad eli lisättiin active directory domain services
 promote this server
 new forest
-root firma.intra
+root firma.intraDNS asetuksia muutetaan
+forwarders
+
+
+![image](https://user-images.githubusercontent.com/111054156/201865079-afb950b3-7a07-40aa-b56e-1c701b81e489.png)
