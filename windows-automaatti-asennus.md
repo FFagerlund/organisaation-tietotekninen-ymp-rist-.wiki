@@ -29,7 +29,7 @@ Valittiin ylempi 2004 versio
 1. Voi käynnistää sovellukset niinkuin haluaa
 2. Työkalut joilla tehdään automaatti asennus
 3. Pystyy configuroimaan / tekee valmiita paketteja jotka käynnistyy kun kone aukeaa
-
+4. ^
 5. Tarkotettu käyttäjä asetuksen muuttamiseen kesken asennuksen
 6. voidaan etäältä vaihtaa aktivointi avain
 7. voidaan testata kuinka nopea järjestelmä on / erilaisia mittareita
