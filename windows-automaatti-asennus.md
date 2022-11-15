@@ -15,5 +15,12 @@
 [Järjestelmien monistus ~ ict-opinnot](http://ict-opinnot/Shared%20Documents/J%C3%A4rjestelmien%20monistus%20wds-bdd-waik.pdf)
 otetaan IE enhanced security config pois käytöstä (yleensä ei oteta pois)
 
+[windows automated installation kit windows 11](https://learn.microsoft.com/en-us/windows-hardware/get-started/adk-install)
+
+Täytyy olla tarkka minkä niistä lataa
+
+![image](https://user-images.githubusercontent.com/111054156/201870464-47f2ea86-af69-4e36-9214-1e710a3414ee.png)
+
+Valittiin ylempi 2004 versio
 
 
