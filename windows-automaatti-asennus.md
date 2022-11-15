@@ -13,6 +13,7 @@
 
 ***
 [Järjestelmien monistus ~ ict-opinnot](http://ict-opinnot/Shared%20Documents/J%C3%A4rjestelmien%20monistus%20wds-bdd-waik.pdf)
+otetaan IE enhanced security config pois käytöstä (yleensä ei oteta pois)
 
 
 
