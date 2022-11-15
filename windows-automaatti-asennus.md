@@ -19,11 +19,14 @@ otetaan IE enhanced security config pois käytöstä (yleensä ei oteta pois)
 
 Täytyy olla tarkka minkä niistä lataa
 
+
 ![image](https://user-images.githubusercontent.com/111054156/201870464-47f2ea86-af69-4e36-9214-1e710a3414ee.png)
 
 Valittiin ylempi 2004 versio
 
+
 ![image](https://user-images.githubusercontent.com/111054156/201873727-184a693a-9035-4dd8-9bd4-7bbd20e39ace.png)
+
 
 
 1. Voi käynnistää sovellukset niinkuin haluaa
@@ -37,12 +40,16 @@ Valittiin ylempi 2004 versio
 9. App-v jos tehdään virtuaali sovelluksia esim win xp jolla käytetään officea
 10. voi yhdistää koneet usb:n kautta (älä laita perus usb johtoa) (mut ketää ei käytä tätä anyway)
 
+
+
 * Vaihdetaan serverin asennusmedia 
+
 
 Windows system image manager = 
 Työkalu jolla rakennetaan automaatti asennus tedosto
 Distribution share luodaan virtuaali kovalevyyn tiedosto 
 kopioidaan DVD levyltä kaikki /E: levyn setup kansioon
 
-![image](https://user-images.githubusercontent.com/111054156/201877361-7a3fbd02-1310-4340-b38a-889f3e55334a.png)
+
+![image](https://user-images.githubusercontent.com/111054156/201877951-72fdce45-d2bb-4c8a-862d-f4b8ac897a59.png)
 
