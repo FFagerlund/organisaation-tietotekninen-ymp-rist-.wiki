@@ -36,3 +36,10 @@ Valittiin ylempi 2004 versio
 8. App-v voi tehdä template pohjia (harvinainen)
 9. App-v jos tehdään virtuaali sovelluksia esim win xp jolla käytetään officea
 10. voi yhdistää koneet usb:n kautta (älä laita perus usb johtoa) (mut ketää ei käytä tätä anyway)
+
+* Vaihdetaan serverin asennusmedia 
+
+Windows system image manager = 
+työkalu jolla rakennetaan automaatti asennus tedosto
+
+
