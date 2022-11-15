@@ -46,10 +46,12 @@ Valittiin ylempi 2004 versio
 
 
 Windows system image manager = 
-Työkalu jolla rakennetaan automaatti asennus tedosto
+Työkalu jolla rakennetaan automaatti asennus tiedosto
+
 Distribution share luodaan virtuaali kovalevyyn tiedosto 
+
 kopioidaan DVD levyltä kaikki /E: levyn setup kansioon
 
 
-![image](https://user-images.githubusercontent.com/111054156/201877951-72fdce45-d2bb-4c8a-862d-f4b8ac897a59.png)
+![image](https://user-images.githubusercontent.com/111054156/201878167-431adb30-d3db-4516-854b-f9e7f6d7ac47.png)
 
