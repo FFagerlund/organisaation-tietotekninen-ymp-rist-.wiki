@@ -2,4 +2,9 @@
 * [blogi](https://paaomablog.wordpress.com/)
 * [dy.fi](https://www.dy.fi/)
 * [ripe.net](https://www.ripe.net/)
-*https://www.kv.fi/
+* [KV](https://www.kv.fi/)
+* [](https://www.aq.fi/)
+* [](https://www.zt.fi/)
+* [](https://www.z0.fi/)
+* [](https://www.qgu.fi/)
+* [](https://www.q0j.fi/)
