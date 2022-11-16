@@ -3,7 +3,7 @@
 * [dy.fi](https://www.dy.fi/)
 * [ripe.net](https://www.ripe.net/)
 * [KV](https://www.petenetlive.com/KB/Article/0000738)
-* [aq] (https://www.dy.fi/aq](https://geekdudes.wordpress.com/2015/10/30/unattended-install-windows-10-using-windows-deployement-service-on-win-server-2012-r2/)
+* [aq](https://geekdudes.wordpress.com/2015/10/30/unattended-install-windows-10-using-windows-deployement-service-on-win-server-2012-r2/)
 * [zt](https://www.windowsafg.com/win10x86_x64_uefi.html)
 * [z0](https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/update-windows-settings-and-scripts-create-your-own-answer-file-sxs?view=windows-11)
 * [qgu](https://www.dy.fi/gqu)
