@@ -1,4 +1,5 @@
 * [tunnin videot](https://raseko-my.sharepoint.com/personal/47360_edu_raseko_fi/_layouts/15/onedrive.aspx?id=%2Fsites%2FTiVi20KA-Syksy22%2FJaetut%20asiakirjat%2FGeneral%2FRecordings&listurl=https%3A%2F%2Fraseko%2Esharepoint%2Ecom%2Fsites%2FTiVi20KA-Syksy22%2FJaetut%20asiakirjat&viewid=7fa95bcd-adb0-4d9e-9db2-f9d4ca0f0998)
+* [ict-opinnot](https://ict-opinnot.raseko.fi/_layouts/15/start.aspx#/Shared%20Documents/Forms/AllItems.aspx#InplviewHash4a091fb7-b4ac-4fa2-85ac-1c2bcdb9d13b=)
 * [blogi](https://paaomablog.wordpress.com/)
 * [dy.fi](https://www.dy.fi/)
 * [ripe.net](https://www.ripe.net/)
