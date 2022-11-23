@@ -1,3 +1,4 @@
+[pdf aiheesta](https://ict-opinnot.raseko.fi/Shared%20Documents/TCP_IP.pdf)
 # DHCP
 
 [Dynamic host configuration protocol](https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol) 
