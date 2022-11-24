@@ -20,7 +20,8 @@ Verkko-osoite on tietoliikenneverkon solmun tai isännän tunniste. Verkko-osoit
 
 ## Network operating system (NOS)
 
-Verkkokäyttöjärjestelmä on erikoistunut käyttöjärjestelmä verkkolaitteelle, kuten reitittimelle, kytkimelle tai palomuurille.
+Verkkokäyttöjärjestelmä on erikoistunut käyttöjärjestelmä verkkolaitteelle, kuten reitittimelle, kytkimelle tai palomuurille. 
+Historiallisesti verkkokäyttöominaisuuksilla varustettuja käyttöjärjestelmiä kuvattiin verkkokäyttöjärjestelmiksi, koska ne mahdollistivat henkilökohtaisten tietokoneiden (PC:iden) osallistumisen tietokoneverkkoihin ja jaetun tiedostojen ja tulostimien käytön lähiverkossa (LAN).
 
 
 
