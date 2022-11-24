@@ -9,12 +9,18 @@ Esimerkiksi kun käyttäjä kirjautuu sisään tietokoneeseen, joka on osa Windo
 
 # Directory service
 
-hakemistopalvelu tai nimipalvelu yhdistää verkkoresurssien nimet niiden vastaaviin verkko-osoitteisiin. Se on jaettu tietoinfrastruktuuri jokapäiväisten kohteiden ja verkkoresurssien paikantamiseen, hallintaan, hallintaan ja järjestämiseen. Se voi sisältää taltioita, kansioita, tiedostoja, tulostimia, käyttäjiä, ryhmiä, laitteita, puhelinnumeroita ja muita objekteja.
+hakemistopalvelu tai nimipalvelu yhdistää verkkoresurssien nimet niiden vastaaviin verkko-osoitteisiin (Network address). Se on jaettu tietoinfrastruktuuri jokapäiväisten kohteiden ja verkkoresurssien paikantamiseen, hallintaan, hallintaan ja järjestämiseen. Se voi sisältää taltioita, kansioita, tiedostoja, tulostimia, käyttäjiä, ryhmiä, laitteita, puhelinnumeroita ja muita objekteja.
 
-Hakemistopalvelu on verkkokäyttöjärjestelmän kriittinen osa. Hakemistopalvelin tai nimipalvelin on palvelin, joka tarjoaa tällaisen palvelun. Hakemistopalvelin pitää jokaista verkon resurssia objektina.
+Hakemistopalvelu on verkkokäyttöjärjestelmän(Network operating system) kriittinen osa. Hakemistopalvelin tai nimipalvelin on palvelin, joka tarjoaa tällaisen palvelun. Hakemistopalvelin pitää jokaista verkon resurssia objektina.
 
 
+## Network address
 
+Verkko-osoite on tietoliikenneverkon solmun tai isännän tunniste. Verkko-osoitteet on suunniteltu yksilöllisiksi tunnisteiksi koko verkossa, vaikka jotkut verkot sallivat paikalliset, yksityiset osoitteet tai paikallisesti hallinnoidut osoitteet, jotka eivät välttämättä ole yksilöllisiä.
+
+## Network operating system (NOS)
+
+Verkkokäyttöjärjestelmä on erikoistunut käyttöjärjestelmä verkkolaitteelle, kuten reitittimelle, kytkimelle tai palomuurille.
 
 
 
